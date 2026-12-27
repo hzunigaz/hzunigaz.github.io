@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilario Zúñiga Zavala — Game Designer &amp; Gameplay Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cosmic-bg" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <a href="#top" id="brand-top" class="nav-brand">HILARIO ZÚÑIGA ZAVALA</a>
+    <nav class="nav-links">
+      <a href="#trance">TRANCE</a>
+      <a href="#projects">Projects</a>
+      <a href="#design-sheets">Design Docs</a>
+      <a href="https://github.com/ZEROIIMX" target="_blank" rel="noopener">GitHub</a>
+      <a href="#contact" class="btn-vfx nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO + SHOWREEL WIDE CON EFECTO SLIDE -->
+    <section id="showreel" class="hero reveal">
+      <div class="hero-header">
+        <h1>Game Designer &amp; Gameplay Developer</h1>
+        <p class="subtitle">
+          Unreal Engine 5.8 (C++ &amp; Blueprints) · Unity (C#) · Blender 3D · Futuregames Warsaw Alumni
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/ZEROIIMX" target="_blank" rel="noopener" class="btn-vfx">GitHub Profile</a>
+        </div>
+      </div>
+
+      <div class="showreel-frame slide-on-scroll">
+        <video autoplay loop muted playsinline controls>
+          <source src="assets/videos/VIDEO_COVER_X2.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <!-- TRANCE + PANEL LATERAL DE HERRAMIENTAS Y HABILIDADES -->
+    <section id="trance" class="section reveal">
+      <div class="section-label">FLAGSHIP WIP · SYSTEMS &amp; ARCHITECTURE</div>
+      <h2>TRANCE — 3rd-Person Hack-and-Slash Roguelike</h2>
+
+      <div class="bento-split">
+        <div class="left-stack">
+          <div class="card">
+            <video autoplay loop muted playsinline class="card-video">
+              <source src="assets/videos/TRANCE_VIDEO_COVERX2.mp4" type="video/mp4" />
+            </video>
+            <div class="card-body">
+              <div class="tags">
+                <span>UE5.8</span><span>C++</span><span>Blueprints</span><span>Blender 3D</span>
+              </div>
+              <p>
+                Action roguelike focused on expressive combat, weapon mastery, and modular systems.
+                Public showcase intentionally excludes story spoilers, internal balance formulas, and private progression rules.
+              </p>
+              <ul class="tech-list">
+                <li><strong>Modular Combat Pipeline (C++):</strong> Separation between hit detection, damage resolution, and post-hit notifications.</li>
+                <li><strong>Data-Driven Design:</strong> Configurable attack and combo definitions tied to weapons with reusable modifiers.</li>
+                <li><strong>Shared Components:</strong> Reusable health and stats architecture across player and enemy characters.</li>
+                <li><strong>Differentiated Progression:</strong> Run-scoped upgrades separated from persistent unlocks.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card moodboard-wide">
+            <img src="assets/images/trance-moodboard.webp" alt="TRANCE Visual Direction Moodboard" class="card-img zoomable" />
+            <div class="card-body">
+              <h3>Visual Direction &amp; Moodboard</h3>
+              <p class="muted">Reference collage: brutalist architecture, Maya motifs, neon flora, and stylized sci-fi framing. (Reference board — not final game art.)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="side-stack">
+          <!-- TECH STACK & TOOLS CON ICONOS -->
+          <div class="card tool-panel">
+            <h3>Tech Stack &amp; Tools</h3>
+            <div class="tool-grid">
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8v6a4 4 0 0 0 8 0V8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>UE 5.8</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12h6M12 9v6" stroke="currentColor" stroke-width="2"/></svg>
+                <span>C++</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><rect x="3" y="5" width="7" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="14" width="7" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 7.5h4v9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Blueprints</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Unity / C#</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Blender 3D</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><circle cx="6" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 8.5V12a6 6 0 0 0 6 6h3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Git</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><path d="M5 12l7-7 7 7-7 7z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Jira</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 16L16 8" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Miro</span>
+              </div>
+              <div class="tool-item">
+                <svg viewBox="0 0 24 24" class="tool-icon" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>EN / ES</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CORE SKILLS & ABILITIES -->
+          <div class="card skills-panel">
+            <h3>Core Skills &amp; Abilities</h3>
+            <ul class="skills-list">
+              <li><strong>Gameplay &amp; Combat Systems</strong><span>Combo loops, hit-stop/telegraphs, modifiers</span></li>
+              <li><strong>Level &amp; Spatial Design</strong><span>Blockouts, encounter pacing, Blender environments</span></li>
+              <li><strong>Engine Architecture</strong><span>C++ components, Data Assets, Blueprints</span></li>
+              <li><strong>UX/UI &amp; Prototyping</strong><span>HUD readability, rapid iteration, debug flows</span></li>
+              <li><strong>Bilingual Tech Ops (2.5+ yrs)</strong><span>Root-cause triage, QA reporting, US comms</span></li>
+            </ul>
+          </div>
+
+          <div class="card compact-card">
+            <h3>Public Architecture Scope</h3>
+            <p class="muted">Clean C++ component showcases and design updates published incrementally on GitHub.</p>
+            <a href="https://github.com/ZEROIIMX" target="_blank" rel="noopener" class="text-link">View GitHub Repositories →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTROS PROYECTOS (MOSAICOS DISTINTOS) -->
+    <section id="projects" class="section reveal">
+      <div class="section-label">SHIPPED &amp; PROTOTYPE SHOWCASE</div>
+      <h2>Selected Projects</h2>
+
+      <div class="bento-projects">
+        <!-- NANA INTO THE BANANA -->
+        <article class="card span-wide">
+          <div class="project-horizontal">
+            <video autoplay loop muted playsinline class="card-video-side">
+              <source src="assets/videos/NANA_VIDEO_COVERX2.mp4" type="video/mp4" />
+            </video>
+            <div class="card-body">
+              <div class="tags">
+                <span>Futuregames Warsaw</span><span>Itch.io</span><span>Game &amp; Level Design</span><span>UX/UI</span>
+              </div>
+              <h3>Nana into the Banana</h3>
+              <p>Collaborative 3D title developed at Futuregames Warsaw. Contributed to core game design, level blockout and environment work in Blender, systems design, and UX/UI implementation.</p>
+              <a href="https://futuregames.itch.io/nanaintothebanana" target="_blank" rel="noopener" class="btn-vfx small">Play on Itch.io</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- THESE DEMONS OF MINE -->
+        <article class="card">
+          <video autoplay loop muted playsinline class="card-video">
+            <source src="assets/videos/TDOM_VIDEO_COVERX2.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="tags">
+              <span>Futuregames Warsaw</span><span>Unity</span><span>Combat Design</span>
+            </div>
+            <h3>These Demons of Mine</h3>
+            <p>Dark stylized 3D action game. Focused on combat tuning, enemy behavior design, programming support, and in-engine integration.</p>
+            <a href="https://futuregames.itch.io/thesedemonsofmine" target="_blank" rel="noopener" class="btn-vfx small">Play on Itch.io</a>
+          </div>
+        </article>
+
+        <!-- PROJECT_S -->
+        <article class="card">
+          <video autoplay loop muted playsinline class="card-video">
+            <source src="assets/videos/PROJECT_S_VIDEO_COVERX2.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="tags">
+              <span>Unity</span><span>C#</span><span>2-Week Solo Sprint</span>
+            </div>
+            <h3>Project_S — Multi-Phase Boss Shooter</h3>
+            <p>Complete 2D arcade shooter built solo in 2 weeks. Features a stat-driven multi-phase boss that alters attack patterns and behaviors across combat phases. <em>(Gameplay footage showcase; source archive unavailable.)</em></p>
+          </div>
+        </article>
+
+        <!-- PROJECT_T -->
+        <article class="card span-full compact-horizontal">
+          <video autoplay loop muted playsinline class="card-video-compact">
+            <source src="assets/videos/PROJECT_T_VIDEO_COVERX2.mp4" type="video/mp4" />
+          </video>
+          <div class="card-body">
+            <div class="tags">
+              <span>Unreal Engine</span><span>Prototype Archive</span><span>Movement &amp; Lobby</span>
+            </div>
+            <h3>Project_T — Pre-Futuregames UE Prototype</h3>
+            <p>My first Unreal Engine project built to apply to Futuregames Warsaw. Explored fast-paced FPS movement (dash, slide, jetpack) and early multiplayer lobby experimentation using legacy UE4 networking tutorials.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOJAS DE DISEÑO (CONTACT SHEET + LIGHTBOX) -->
+    <section id="design-sheets" class="section reveal">
+      <div class="section-label">PAPER &amp; SYSTEM DESIGN ARCHIVE</div>
+      <h2>Game Design Sheets &amp; Level Studies</h2>
+      <p class="section-note">Click any sheet to inspect full size.</p>
+      <div class="contact-sheet">
+        <img src="assets/images/sheet-trance-controls.jpeg" alt="TRANCE Controls, Modes and Map Sheet" class="zoomable" />
+        <img src="assets/images/sheet-trance-combat.jpeg" alt="TRANCE Weapons, Bosses and Enemies Sheet" class="zoomable" />
+        <img src="assets/images/sheet-trance-stats.jpeg" alt="TRANCE Stats, Loadout and Progression Sheet" class="zoomable" />
+        <img src="assets/images/sheet-trance-combos.jpeg" alt="TRANCE Combos, Buffs and Character Sheet" class="zoomable" />
+        <img src="assets/images/sheet-kungfoo-haunted.jpeg" alt="Kung-Foo and House of the Haunted Design Sheet" class="zoomable" />
+        <img src="assets/images/sheet-true-collision.jpeg" alt="True Collision Design Sheet" class="zoomable" />
+        <img src="assets/images/sheet-14k-peace.jpeg" alt="14K Peace Design Sheet" class="zoomable" />
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="section reveal">
+      <div class="card contact-box">
+        <h2>Let’s Build Something Playable</h2>
+        <p class="muted">Based in Mexico · Remote-ready worldwide (EN / ES Bilingual) · Open to Game Design, Gameplay Dev, Technical QA &amp; Freelance.</p>
+        <div class="hero-actions center">
+          <button type="button" id="email-btn" data-email="rev2load@gmail.com" class="btn-vfx">Email Me</button>
+        </div>
+        <p id="email-status" class="muted email-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL ZOOM -->
+  <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+    <img id="lightbox-img" src="" alt="Expanded view" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
