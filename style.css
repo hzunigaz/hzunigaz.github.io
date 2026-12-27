@@ -401,26 +401,121 @@ main {
     display: block;
 }
 
-.contact-sheet {
+.collage-stage {
+    padding: 18px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 16px;
+    gap: 14px;
 }
 
-    .contact-sheet img {
-        width: 100%;
-        aspect-ratio: 4 / 3;
-        object-fit: cover;
-        border-radius: 14px;
-        border: 1px solid var(--border-glow);
-        cursor: zoom-in;
-        transition: transform 0.2s ease, border-color 0.2s ease;
+.collage-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.collage-tab {
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border-glow);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text-muted);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+    .collage-tab:hover,
+    .collage-tab.is-active {
+        color: var(--text-main);
+        border-color: var(--accent);
+        background: rgba(74, 212, 255, 0.16);
     }
 
-        .contact-sheet img:hover {
-            transform: translateY(-3px);
-            border-color: var(--accent);
-        }
+.collage-viewport {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--border-glow);
+    background: #040812;
+    aspect-ratio: 4 / 3;
+}
+
+.collage-slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+    .collage-slide.is-active {
+        display: block;
+    }
+
+    .collage-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        cursor: zoom-in;
+        display: block;
+    }
+
+.collage-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: rgba(5, 9, 20, 0.78);
+    color: var(--text-main);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+    .collage-nav:hover {
+        background: rgba(74, 212, 255, 0.24);
+        border-color: var(--accent);
+    }
+
+    .collage-nav.prev {
+        left: 12px;
+    }
+
+    .collage-nav.next {
+        right: 12px;
+    }
+
+.collage-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.8rem;
+}
+
+.collage-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.collage-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(150, 176, 204, 0.35);
+}
+
+    .collage-dot.is-active {
+        width: 20px;
+        background: var(--accent);
+    }
 
 .contact-box {
     padding: clamp(28px, 5vw, 48px);
@@ -551,14 +646,13 @@ main {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .contact-sheet {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
+    .collage-stage {
+        padding: 12px;
     }
-}
 
-@media (max-width: 420px) {
-    .contact-sheet {
-        grid-template-columns: 1fr;
+    .collage-nav {
+        width: 34px;
+        height: 34px;
+        font-size: 1.25rem;
     }
 }

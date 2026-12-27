@@ -213,19 +213,61 @@
       </div>
     </section>
 
-    <!-- HOJAS DE DISEÑO (CONTACT SHEET + LIGHTBOX) -->
+    <!-- HOJAS DE DISEÑO (VISOR POR TURNOS + LIGHTBOX) -->
     <section id="design-sheets" class="section reveal">
       <div class="section-label">PAPER &amp; SYSTEM DESIGN ARCHIVE</div>
       <h2>Game Design Sheets &amp; Level Studies</h2>
-      <p class="section-note">Click any sheet to inspect full size.</p>
-      <div class="contact-sheet">
-        <img src="assets/images/sheet-trance-controls.jpeg" alt="TRANCE Controls, Modes and Map Sheet" class="zoomable" />
-        <img src="assets/images/sheet-trance-combat.jpeg" alt="TRANCE Weapons, Bosses and Enemies Sheet" class="zoomable" />
-        <img src="assets/images/sheet-trance-stats.jpeg" alt="TRANCE Stats, Loadout and Progression Sheet" class="zoomable" />
-        <img src="assets/images/sheet-trance-combos.jpeg" alt="TRANCE Combos, Buffs and Character Sheet" class="zoomable" />
-        <img src="assets/images/sheet-kungfoo-haunted.jpeg" alt="Kung-Foo and House of the Haunted Design Sheet" class="zoomable" />
-        <img src="assets/images/sheet-true-collision.jpeg" alt="True Collision Design Sheet" class="zoomable" />
-        <img src="assets/images/sheet-14k-peace.jpeg" alt="14K Peace Design Sheet" class="zoomable" />
+      <p class="section-note">Switch between curated collages or click the frame to inspect full size.</p>
+
+      <div class="collage-stage card" data-active="0">
+        <div class="collage-toolbar" role="tablist" aria-label="Design sheet collages">
+          <button type="button" class="collage-tab is-active" data-index="0" role="tab" aria-selected="true">
+            Papers &amp; Notes
+          </button>
+          <button type="button" class="collage-tab" data-index="1" role="tab" aria-selected="false">
+            Covers &amp; Titles
+          </button>
+          <button type="button" class="collage-tab" data-index="2" role="tab" aria-selected="false">
+            Systems &amp; References
+          </button>
+        </div>
+
+        <div class="collage-viewport">
+          <button type="button" class="collage-nav prev" aria-label="Previous collage">‹</button>
+
+          <figure class="collage-slide is-active">
+            <img
+              src="assets/images/COLLAGE_PAPERS.jpeg"
+              alt="Collage of handwritten game design papers and notes"
+              class="zoomable"
+            />
+          </figure>
+          <figure class="collage-slide">
+            <img
+              src="assets/images/COLLAGE_COVERS.jpeg"
+              alt="Collage of Nana into the Banana, Project S, Project T and These Demons of Mine covers"
+              class="zoomable"
+            />
+          </figure>
+          <figure class="collage-slide">
+            <img
+              src="assets/images/COLLAGE_REFERENCES.jpeg"
+              alt="Collage of combat sheets, level blockouts and environment references"
+              class="zoomable"
+            />
+          </figure>
+
+          <button type="button" class="collage-nav next" aria-label="Next collage">›</button>
+        </div>
+
+        <div class="collage-footer">
+          <span id="collage-caption" class="muted">1 / 3 — Papers &amp; Notes</span>
+          <div class="collage-dots" aria-hidden="true">
+            <span class="collage-dot is-active"></span>
+            <span class="collage-dot"></span>
+            <span class="collage-dot"></span>
+          </div>
+        </div>
       </div>
     </section>
 
