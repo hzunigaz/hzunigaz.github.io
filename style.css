@@ -57,7 +57,7 @@ body {
     justify-content: space-between;
     gap: 16px;
     padding: 14px clamp(18px, 4vw, 48px);
-    background: rgba(5, 9, 20, 0.82);
+    background: rgba(5, 9, 20, 0.86);
     backdrop-filter: blur(14px);
     border-bottom: 1px solid rgba(74, 212, 255, 0.16);
 }
@@ -468,6 +468,97 @@ main {
     .bento-projects,
     .project-horizontal,
     .compact-horizontal {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --header-offset: 104px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 12px;
+        width: 100%;
+    }
+
+    .nav-brand {
+        font-size: 0.88rem;
+        letter-spacing: 0.08em;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: flex-start;
+        width: 100%;
+        gap: 10px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 2px 4px 4px;
+    }
+
+        .nav-links::-webkit-scrollbar {
+            display: none;
+        }
+
+        .nav-links a {
+            flex: 0 0 auto;
+            font-size: 0.86rem;
+            white-space: nowrap;
+        }
+
+        .nav-links .btn-vfx,
+        .nav-cta {
+            padding: 6px 12px;
+            font-size: 0.7rem;
+        }
+
+    main {
+        width: 94vw;
+        padding-bottom: 64px;
+    }
+
+    .hero {
+        padding: 28px 0 20px;
+    }
+
+        .hero h1 {
+            font-size: clamp(1.55rem, 7vw, 2.2rem);
+        }
+
+    .showreel-frame video,
+    .card-video {
+        max-height: 260px;
+    }
+
+    .card-body,
+    .tool-panel,
+    .skills-panel,
+    .compact-card {
+        padding: 16px;
+    }
+
+    .tool-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-sheet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+
+@media (max-width: 420px) {
+    .contact-sheet {
         grid-template-columns: 1fr;
     }
 }
