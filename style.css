@@ -12,7 +12,9 @@
     --header-offset: 96px;
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -122,6 +124,10 @@ body {
         padding: 8px 14px;
         font-size: 0.72rem;
     }
+
+.card-body .btn-vfx.small {
+    margin-top: 18px;
+}
 
 main {
     width: min(1240px, 92vw);
